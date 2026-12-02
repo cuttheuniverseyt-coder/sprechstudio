@@ -459,7 +459,9 @@ function micBlocked(err){
   sheet(s => {
     if (inViewer){
       s.append(el('h4', null, 'Im Link ist das Mikrofon gesperrt'));
-      s.append(el('p', null, 'Zum Aufnehmen lädst du einmal die Aufnahme-Fassung des Sprechstudios herunter und öffnest sie in Chrome oder Edge (Doppelklick auf die Datei). Dort fragt der Browser nach dem Mikrofon – erlauben, fertig. Lauftext, Tempo und Skripte sind dieselben.'));
+      s.append(el('p', null, 'Zum Aufnehmen öffne das Sprechstudio unter dieser Adresse in Chrome oder Edge – dort funktioniert das Mikrofon und die Skripte sind immer aktuell:'));
+      const link = el('p', 'fname', 'https://cuttheuniverseyt-coder.github.io/sprechstudio/'); s.append(link);
+      s.append(el('p', null, 'Alternativ: die Aufnahme-Fassung als Datei herunterladen (unten).'));
       s.append(el('p', null, 'Ohne Download geht es auch so: Lauftext hier starten und gleichzeitig mit dem Handy (Sprachmemo) aufnehmen.'));
       const row = el('div', 'row');
       const b = el('button', 'btn', 'Aufnahme-Fassung herunterladen');
